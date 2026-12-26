@@ -37,7 +37,7 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 - [Movement notation and interoperability validation](GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md).
 - [Labanotation and movement-score research](LABANOTATION-MOVEMENT-SCORE-RESEARCH-2026-11.md).
 - [Microsoft LabanotationSuite and Movement Annotation Tools](https://github.com/donfelohke/Genje/pull/74) — bounded tool-identity and capability comparison; robotics gesture authoring is not equivalent to full-body dance notation.
-- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA/pull/104) — systems/runtime and spatial-data research supporting movement-centred workflows; includes a bounded audit of Microsoft's LabanotationSuite. GENJE remains authoritative for choreographic authorship, movement interpretation, performance practice and cultural consent.
+- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-01-EXTENDED-REALITY-AND-SPATIAL-COMPUTING-MASTER-PROGRAMME-2026-12-24.md) — systems/runtime and spatial-data research supporting movement-centred workflows; includes a bounded audit of Microsoft's LabanotationSuite. GENJE remains authoritative for choreographic authorship, movement interpretation, performance practice and cultural consent.
 - [Kinetics, livecoding and IKAI interaction](KINETICS-LIVECODING-AND-IKAI-INTERACTION-2026-11-18.md).
 
 ## Creative provenance and performance
