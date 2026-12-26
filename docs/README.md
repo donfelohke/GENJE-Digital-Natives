@@ -53,7 +53,7 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 - [Women and epistemic authority](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — critical context for authorship, recognition and representation.
 - [Oral history, translation and knowledge governance method](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent and provenance principles for any future oral-history or cultural-memory work.
 
-## African knowledge, cultural memory and embodied practice
+## African civilisations and historical synthesis
 - [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared source framework for intellectual traditions, oral and manuscript knowledge, regional exchange and historical representation.
 
 GENJE-specific work remains responsible for contemporary performance, movement, sound, authorship and consent; no unsupported descent or continuity claim is implied.
