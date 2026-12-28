@@ -2,12 +2,12 @@
 
 ## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
 - [GENJE Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to this repository's purpose, audiences, evidence, local constraints and acceptance checks.
 - Existing dated copy, editorial, design and technical-writing records remain available as source history and specialist guidance; consult their stated status and authority. The shared doctrine does not silently ratify a proposal or replace local source-of-truth documents.
 ## Portfolio ownership and authority · 21 December 2026
 
-The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music, movement, choreography and choreohacking. This index routes creative work, technical research and provenance records.
 
@@ -34,8 +34,8 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 - [Movement and music interoperability study](GENJE-MOVEMENT-MUSIC-INTEROPERABILITY-STUDY-2026-11-20.md).
 - [Movement notation and interoperability validation](GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md).
 - [Labanotation and movement-score research](LABANOTATION-MOVEMENT-SCORE-RESEARCH-2026-11.md).
-- [Microsoft LabanotationSuite and Movement Annotation Tools](https://github.com/donfelohke/Genje/pull/74) — bounded tool-identity and capability comparison; robotics gesture authoring is not equivalent to full-body dance notation.
-- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-01-EXTENDED-REALITY-AND-SPATIAL-COMPUTING-MASTER-PROGRAMME-2026-12-24.md) — systems/runtime and spatial-data research supporting movement-centred workflows; includes a bounded audit of Microsoft's LabanotationSuite. GENJE remains authoritative for choreographic authorship, movement interpretation, performance practice and cultural consent.
+- [Microsoft LabanotationSuite and Movement Annotation Tools](https://github.com/donfelohke/GENJE-Digital-Natives/pull/74) — bounded tool-identity and capability comparison; robotics gesture authoring is not equivalent to full-body dance notation.
+- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARENA-XR-01-EXTENDED-REALITY-AND-SPATIAL-COMPUTING-MASTER-PROGRAMME-2026-12-24.md) — systems/runtime and spatial-data research supporting movement-centred workflows; includes a bounded audit of Microsoft's LabanotationSuite. GENJE remains authoritative for choreographic authorship, movement interpretation, performance practice and cultural consent.
 - [Kinetics, livecoding and IKAI interaction](KINETICS-LIVECODING-AND-IKAI-INTERACTION-2026-11-18.md).
 
 ## Creative provenance and performance
@@ -48,13 +48,13 @@ GENJE is the EXPRESSION practice: Genge-rooted sound, E-Genge, livecoding, music
 
 ## African knowledge, cultural memory and embodied practice
 
-- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — contextual research on oral literature, language, memory and knowledge transmission.
-- [Oruka primary texts and critical debates](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — comparative research on philosophical authorship and dialogue.
-- [Women and epistemic authority](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — critical context for authorship, recognition and representation.
-- [Oral history, translation and knowledge governance method](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent and provenance principles for any future oral-history or cultural-memory work.
+- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — contextual research on oral literature, language, memory and knowledge transmission.
+- [Oruka primary texts and critical debates](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — comparative research on philosophical authorship and dialogue.
+- [Women and epistemic authority](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — critical context for authorship, recognition and representation.
+- [Oral history, translation and knowledge governance method](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent and provenance principles for any future oral-history or cultural-memory work.
 
 ## African civilisations and historical synthesis
-- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared source framework for intellectual traditions, oral and manuscript knowledge, regional exchange and historical representation.
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared source framework for intellectual traditions, oral and manuscript knowledge, regional exchange and historical representation.
 
 GENJE-specific work remains responsible for contemporary performance, movement, sound, authorship and consent; no unsupported descent or continuity claim is implied.
 
@@ -68,41 +68,41 @@ GENJE-specific work remains responsible for contemporary performance, movement, 
 - [Research directory](research/).
 
 ## Ecosystem
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, governance and provenance.
-- [WARENA](https://github.com/donfelohke/WARENA) — CAPABILITY infrastructure and systems engineering.
-- [IKAI](https://github.com/donfelohke/Ikai) — MIRROR reflective-computing research.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT enterprise and sole transaction interface.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared identity, governance and provenance.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — CAPABILITY infrastructure and systems engineering.
+- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — MIRROR reflective-computing research.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT enterprise and sole transaction interface.
 
 **GLORY → GENJE / GENJENESS.** GENJE is creative practice, not a separate checkout brand. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Cooperative and embodied computing — 2026-11-27
 
-- [Cross-domain synthesis in FELOH Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — connects livecoding, movement, spatial interaction, federated creative infrastructure and cooperative ownership. GENJE remains the source of record for creative practice, movement interoperability and provenance.
+- [Cross-domain synthesis in FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — connects livecoding, movement, spatial interaction, federated creative infrastructure and cooperative ownership. GENJE remains the source of record for creative practice, movement interoperability and provenance.
 
 ## Portfolio-wide quality standard
 
-- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
 
 ## Quality and assurance
 
 - [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
 
 ## Portfolio technology programme · 6 December 2026
-- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — GENJE's creative, livecoding, audiovisual and movement capabilities with technology and provenance boundaries.
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — GENJE's creative, livecoding, audiovisual and movement capabilities with technology and provenance boundaries.
 
 ## Portfolio technology boundary · 6 December 2026
-- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. GENJE retains cultural, creative, choreographic and expressive authorship; WARENA enables technical infrastructure without owning the creative practice.
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. GENJE retains cultural, creative, choreographic and expressive authorship; WARENA enables technical infrastructure without owning the creative practice.
 
 ## Free Culture and live-coding practice · 24 December 2026
 
 - [Free Culture, Live Coding and Performance Practice](GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) — crosswalk for TOPLAP, Algorave, Free Cultural Works, rights, performance records and creative source preservation. RESEARCH / PRACTICE CROSSWALK; no new manifesto or event standard.
-- Shared rights, LibreSource and community-protocol map: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
+- Shared rights, LibreSource and community-protocol map: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
 
 
 ## Portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update and integration register. GENJE retains authority over choreographic authorship, notation practice, movement interpretation, cultural context and creative provenance; technical interchange does not flatten these distinct records.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update and integration register. GENJE retains authority over choreographic authorship, notation practice, movement interpretation, cultural context and creative provenance; technical interchange does not flatten these distinct records.
 
 ## FELOH master architecture baseline · 26 December 2026
 
-- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
+- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
