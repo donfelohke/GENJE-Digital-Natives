@@ -62,7 +62,7 @@ The canonical cross-repository ownership map, public presentation, audience jour
 ## Public copy and editorial standard
 
 This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use rhythmic, embodied and culturally specific language grounded in actual sound, movement, code, score, rehearsal, performance or source records. Credit collaborators and source communities. Distinguish research, proposal, work-in-progress, rehearsal and public performance. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records. The proposed [FELOH Technical Documentation & Evidence-Led Case Study Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) provides shared guidance for reproducibility, claim provenance and evidence-led project records.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; owner-approved working standard; see the consolidated system in FELOH Corpus.
 
 ## Communication standard
 
@@ -72,3 +72,8 @@ This repository applies the [FELOH Communication & Design Doctrine](https://gith
 ## SHOW, DON'T TELL — evidence in practice
 
 Show the authored work: sound, code, scores, movement studies, rehearsal records, performances and collaborator credits. Distinguish research, proposal, work in progress, rehearsal and public release; preserve cultural context, consent and provenance.
+
+
+## SHOW, DON'T TELL — owner-approved communication system
+
+[FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across the portfolio. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
