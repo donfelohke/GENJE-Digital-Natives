@@ -42,9 +42,9 @@ Credit composers, performers, choreographers, notators, collaborators and source
 
 ## Wider practice
 
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared knowledge, terminology and provenance.
-- [WARENA](https://github.com/donfelohke/WARENA) — technical systems and infrastructure.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — GRACE / ROOT and sole transaction interface.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared knowledge, terminology and provenance.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — technical systems and infrastructure.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE / ROOT and sole transaction interface.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent and publication approval.
 
 **ONLY NAKEBUSEN TRANSACTS.** GENJE is not a commercial checkout or booking surface.
@@ -61,9 +61,14 @@ The canonical cross-repository ownership map, public presentation, audience jour
 
 ## Public copy and editorial standard
 
-This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use rhythmic, embodied and culturally specific language grounded in actual sound, movement, code, score, rehearsal, performance or source records. Credit collaborators and source communities. Distinguish research, proposal, work-in-progress, rehearsal and public performance. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records. The proposed [FELOH Technical Documentation & Evidence-Led Case Study Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) provides shared guidance for reproducibility, claim provenance and evidence-led project records.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use rhythmic, embodied and culturally specific language grounded in actual sound, movement, code, score, rehearsal, performance or source records. Credit collaborators and source communities. Distinguish research, proposal, work-in-progress, rehearsal and public performance. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records. The proposed [FELOH Technical Documentation & Evidence-Led Case Study Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) provides shared guidance for reproducibility, claim provenance and evidence-led project records.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
 
 ## Communication standard
 
-This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and implementation. See the [documentation index](docs/README.md) for current records.
+This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and implementation. See the [documentation index](docs/README.md) for current records.
+
+
+## SHOW, DON'T TELL
+
+This repository applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH communication system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). See the [repository-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) for its audience, evidence, design and authority boundaries.
