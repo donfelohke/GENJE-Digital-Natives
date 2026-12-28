@@ -27,3 +27,8 @@ This is an owner-approved working application of the 29 December 2026 SHOW, DON'
 Authorship, credit, rights, consent, cultural attribution and release maturity are mandatory publication checks.
 
 The shared doctrine governs communication principles; specialist records govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
+
+
+## Six-discipline application
+
+This repository applies the six disciplines with Creative copy as its primary expressive mode: Designcopy shapes scores, documentation and experience interfaces; Techcopy explains code, tools and formats without overstating implementation; Webcopy introduces actual work and directs readers to source records; Adcopy is limited to truthful event or release information that is confirmed; Brandcopy protects GENJE's Genge-rooted identity and distinction from WARENA; Creative copy foregrounds authored sound, code, movement, choreography and performance with accurate credits, context, consent and provenance. Technical communication and research communication retain their separate evidence roles.
