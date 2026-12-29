@@ -1,4 +1,4 @@
-# GENJE — EXPRESSION
+# GENJE — GLORY · CREATIVE EXPRESSION
 
 
 <!-- Canonical repository identity -->
