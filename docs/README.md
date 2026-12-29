@@ -81,7 +81,7 @@ GENJE-specific work remains responsible for contemporary performance, movement, 
 - [Santuri-Informed GENJE Programme Framework (2026-11-30)](SANTURI-INSPIRED-GENJE-PROGRAMME-FRAMEWORK-2026-11-30.md) — proposed Sessions, Archives, Labs, Gatherings and Residencies; not launched programmes.
 - [TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — component architecture, Emacs / SCIDE roles, timing, reproducibility and validation work packages.
 - [Technology, scholarship and industry landscape](GENJE-TECHNOLOGY-SCHOLARSHIP-INDUSTRY-LANDSCAPE-2026-11-20.md).
-- [Research directory](research/).
+- [Research records](research/README.md).
 
 ## Ecosystem
 - [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared identity, governance and provenance.
