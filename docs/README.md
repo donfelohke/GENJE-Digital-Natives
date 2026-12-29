@@ -122,3 +122,12 @@ GENJE-specific work remains responsible for contemporary performance, movement, 
 ## FELOH master architecture baseline · 26 December 2026
 
 - [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/GENJE-Digital-Natives`  
+**Public identity:** GENJE Digital Natives · GENJE ZA WARENA | NAKEBUSEN. Genge-rooted digital arts and research across CODE · SOUND · MOVEMENT · EXPERIENCE. Creative Expression. Disruptive Experiences. Exploring livecoding, algorithmic music, choreography, movement notation and generative audiovisual art. #HisGenjeness · @donfelohke  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
