@@ -14,7 +14,7 @@ GENJE stewards the cultural and creative practice of the FELOH ecosystem: Genge-
 
 ## Identity and ecosystem boundary
 
-GENJE ZA WARENA — **THE FIRE OF THE FORMIDABLE** — is an authored creative identity and motivating frame, not a verified universal translation and not a separate commercial division. GENJE is the **GLORY** practice; EXPRESSION describes its creative function. NAKEBUSEN is the **GRACE** practice and only live commercial/transaction interface; ROOT is a functional descriptor for its grounded human practice. WARENA is the **GRIT** practice; CAPABILITY describes its systems-engineering and infrastructure function. These functional descriptors do not replace the canonical GRACE · GRIT · GLORY identities. GENJE does not own the commercial booking or checkout journey. F3L0H is the overarching human authorship identity, not a fifth domain.
+GENJE ZA WARENA — **THE FIRE OF THE FORMIDABLE** — is an authored creative identity and motivating frame, not a verified universal translation and not a separate commercial division. GENJE is the **GLORY** practice; EXPRESSION describes its creative function. NAKEBUSEN is the **GRACE** practice and only live commercial/transaction interface; ROOT is a functional descriptor for its grounded human practice. WARENA is the **GRIT** practice; CAPABILITY describes its systems-engineering and infrastructure function. These functional descriptors do not replace the canonical GRACE · GRIT · GLORY identities. GENJE does not own the commercial booking or checkout journey. F3L0H is the connecting human authorship identity, not a fourth practice.
 
 ## Maturity labels
 
@@ -22,6 +22,6 @@ Use: `LIVE`, `PROTOTYPE`, `RESEARCH`, `CONCEPT`, `HISTORICAL`, `SUPERSEDED`, `UN
 
 ## Change process
 
-Use focused branches and pull requests for substantive changes. Describe creative and technical intent, authorship, cultural context, assets and rights, maturity, validation performed and known limitations. Link shared identity or ecosystem decisions to the [FELOH Sovereign Master Corpus (2026-11-20)](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md); retain earlier portfolio decisions as dated historical records.
+Use focused branches and pull requests for substantive changes. Describe creative and technical intent, authorship, cultural context, assets and rights, maturity, validation performed and known limitations. Link shared identity or ecosystem decisions to the [FELOH Canonical Dictionary & Metadata Vocabulary (2026-12-29)](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md); retain earlier portfolio decisions as dated historical records.
 
 This document records intended governance. It does not assert that a formal committee, review rota, deployment process or repository protection rule is configured.
