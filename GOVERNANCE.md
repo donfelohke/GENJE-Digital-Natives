@@ -14,7 +14,7 @@ GENJE stewards the cultural and creative practice of the FELOH ecosystem: Genge-
 
 ## Identity and ecosystem boundary
 
-GENJE ZA WARENA — **THE FIRE OF THE FORMIDABLE** — is an authored creative identity and motivating frame, not a verified universal translation and not a separate commercial division. GENJE is the EXPRESSION domain. NAKEBUSEN is the ROOT domain and only live commercial practice and transaction interface. WARENA is the distinct CAPABILITY domain for systems engineering and infrastructure. GENJE does not own the commercial booking or checkout journey. F3L0H is the overarching human authorship identity, not a fifth domain.
+GENJE ZA WARENA — **THE FIRE OF THE FORMIDABLE** — is an authored creative identity and motivating frame, not a verified universal translation and not a separate commercial division. GENJE is the **GLORY** practice; EXPRESSION describes its creative function. NAKEBUSEN is the **GRACE** practice and only live commercial/transaction interface; ROOT is a functional descriptor for its grounded human practice. WARENA is the **GRIT** practice; CAPABILITY describes its systems-engineering and infrastructure function. These functional descriptors do not replace the canonical GRACE · GRIT · GLORY identities. GENJE does not own the commercial booking or checkout journey. F3L0H is the overarching human authorship identity, not a fifth domain.
 
 ## Maturity labels
 
