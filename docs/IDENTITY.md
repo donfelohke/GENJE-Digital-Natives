@@ -4,9 +4,9 @@
 
 ## GENJE ZA WARENA
 
-**GENJE ZA WARENA — THE FIRE OF THE FORMIDABLE.**
+**GENJE = GREATNESS. WARENA = THE POWERFUL.**
 
-This is the adopted creative interpretation and motivating identity: purpose, discipline, creative energy and formidable follow-through. It is an authored identity frame, not a verified universal translation or etymological claim.
+**GENJE ZA WARENA** is the preferred creative/enabling relationship between distinct practices. **“The Fire of the Formidable”** remains an authored poetic expression, not a literal translation, dictionary definition or universal etymology.
 
 **Penye NIA, Pana Njia.**
 
@@ -15,11 +15,11 @@ GENJE is the creative field: Genge-rooted sound and aesthetics, AfroTech, liveco
 ## Identity roles
 
 - **FELOH / Don Feloh:** human author, founder and integrated creative practice.
-- **NAKEBUSEN:** parent enterprise and only commercial interface — **Beautiful Roots. Sovereign Systems.**
-- **WARENA:** distinct systems-engineering identity and technical enablement for NAKEBUSEN DIGITAL.
+- **NAKEBUSEN:** distinct loc-care enterprise and the sole commercial transaction interface — **Beautiful Roots. Considered Loc Care.** It is not the parent of WARENA, GENJE or IKAI.
+- **WARENA:** distinct systems-engineering and infrastructure practice; technical capability may enable other practices without becoming their parent or checkout.
 - **GENJE:** cultural identity, creative expression and embodied practice.
 - **IKAI:** reflective-compute research.
-- **FELOH Corpus:** shared canon, evidence, terminology and portfolio decisions.
+- **FELOH Corpus:** shared identity, governance, evidence, terminology, provenance and cross-project navigation.
 - **Gallery:** visual assets, provenance, permissions and approvals.
 
 GENJE and WARENA are related through creative and infrastructural practice, but remain distinct domains. GENJE is not a WARENA product, company or commercial division.
@@ -52,4 +52,4 @@ The visual language should be authored and editorial: rhythm without clutter, ma
 
 The current enterprise lockup is **NAKEBUSEN · WARENA POWERED**. The shared ethos is **GRACE · GRIT · GLORY** and the creative signature is **GENJE ZA WARENA**. GENJE remains an independent cultural and embodied creative practice; it is not a WARENA product, subsidiary, checkout or commercial division. The master positioning is **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
-“The Fire of the Formidable” remains an authored creative interpretation, not a universal translation or settled etymology. Continue to attribute context-sensitive Sheng explanations to their sources. See the [canonical Brand Platform](https://github.com/donfelohke/feloh-corpus/blob/main/docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md).
+“The Fire of the Formidable” remains an authored creative interpretation, not a universal translation or settled etymology. Continue to attribute context-sensitive Sheng explanations to their sources. See the [canonical Brand Platform](https://github.com/donfelohke/Black-Afrika/blob/main/docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md).

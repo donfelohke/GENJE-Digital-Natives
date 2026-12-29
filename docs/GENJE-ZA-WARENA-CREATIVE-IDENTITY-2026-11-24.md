@@ -9,9 +9,9 @@
 ## NAKEBUSEN × WARENA
 
 **GRACE · GRIT · GLORY**  
-**BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
+**ROOTED · SOVEREIGN · OPEN**
 
-GENJE ZA WARENA is the cultural and creative expression connecting Genge-rooted sound, African sonic identity, rhythm, movement, livecoding and computational experimentation with WARENA's technical capability.
+GENJE ZA WARENA is the preferred creative/enabling relationship connecting Genge-rooted sound, African sonic identity, rhythm, movement, livecoding and computational experimentation with WARENA's technical capability. **GENJE = GREATNESS** and **WARENA = THE POWERFUL** are their authored English interpretations; the phrase is not a literal translation.
 
 It is a creative/enabling relationship and shared signature. It does not establish GENJE as a WARENA subsidiary, product, commercial checkout or merged organisation.
 
@@ -37,12 +37,12 @@ GENJE ZA WARENA is a creative signature connecting Genge, African sonic identity
 
 ## Naming and attribution
 
-“The Fire of the Formidable” is an adopted creative interpretation, not a universal translation or established etymology. Record Sheng terms with context, source, speaker/artist attribution and date. Distinguish community and artist explanations from dictionary evidence and historical linguistic claims.
+“The Fire of the Formidable” remains an authored poetic expression, not a literal translation, dictionary definition or universal etymology. Record Sheng terms with context, source, speaker/artist attribution and date. Distinguish community and artist explanations from dictionary evidence and historical linguistic claims.
 
 ## Relationship to NAKEBUSEN and WARENA
 
-NAKEBUSEN is the enterprise and sole customer-facing commercial transaction interface. WARENA is technical capability. GENJE is creative expression. The shared signature connects the practices without collapsing their ownership, responsibilities or maturity.
+NAKEBUSEN is the distinct loc-care enterprise and sole commercial transaction interface, with the current public proposition **Beautiful Roots. Considered Loc Care.** WARENA is the distinct systems-engineering and infrastructure practice. GENJE is creative expression. The shared signature connects the practices without collapsing their ownership, responsibilities or maturity.
 
 > FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.
 
-See the [FELOH Corpus Brand Constitution](https://github.com/donfelohke/feloh-corpus/blob/main/docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md).
+See the [FELOH Corpus Brand Constitution](https://github.com/donfelohke/Black-Afrika/blob/main/docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md).
