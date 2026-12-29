@@ -8,6 +8,8 @@
 **Identity boundary:** The repository slug is GENJE-Digital-Natives. GENJE is the creative practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
+
 **GENJE / GENJE ZA WARENA**  
 **Authored English interpretation:** GREATNESS.
 
