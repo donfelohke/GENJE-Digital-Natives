@@ -112,3 +112,10 @@ The current eight-repository inventory, source-level website inspection, confirm
 ## Shared copy, design and technical authority
 
 Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) for cross-project identity, brandcopy, designcopy, techcopy, webcopy, adcopy, creative copy, website presentation and ownership boundaries. This shared standard does not replace this repository's specialist facts, evidence, implementation or release authority.
+
+
+## Creative identity and public copy · 29 December 2026
+
+**GENJE ZA WARENA.** Genge-rooted digital arts and research across **CODE · SOUND · MOVEMENT · EXPERIENCE**. Creative expression, disruptive experiences: livecoding, algorithmic music, choreography, movement notation and generative audiovisual work. GENJE creates and embodies; WARENA builds and enables.
+
+This is a creative practice and research identity, not a product catalogue or booking channel. Describe each work through its actual code, sound, score, movement practice, instrument, process, collaborators and performance context. Distinguish concept, research, rehearsal, prototype, performance and published release. Credit creators and source communities; publish visual/audio assets only within Gallery's documented rights, consent and channel-approval boundaries. **ONLY NAKEBUSEN TRANSACTS.**
