@@ -1,5 +1,12 @@
 # GENJE Digital Natives — Creative Practice Overview
 
+## Canonical repository identity (verbatim)
+
+**Creative Expression**  
+Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+This statement defines the repository's domain. Detailed scope, workstreams, implementation records and evidence below elaborate this mandate; they do not replace or broaden it.
+
 **Practice:** GLORY  
 **Identity:** GENJE / GENJENESS  
 **Signature expression:** GENJE ZA WARENA  
