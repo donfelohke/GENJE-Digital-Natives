@@ -85,11 +85,11 @@ GENJE-specific work remains responsible for contemporary performance, movement, 
 
 ## Ecosystem
 - [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared identity, governance and provenance.
-- [WARENA](https://github.com/donfelohke/WARENA-Digital) — CAPABILITY infrastructure and systems engineering.
-- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — MIRROR reflective-computing research.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT enterprise and sole transaction interface.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — **GRIT**; systems engineering and infrastructure. CAPABILITY is a functional descriptor.
+- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research; not a fourth practice.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — **GRACE**; loc-care enterprise and sole transaction interface. ROOT is a functional descriptor.
 
-**GLORY → GENJE / GENJENESS.** GENJE is creative practice, not a separate checkout brand. **ONLY NAKEBUSEN TRANSACTS.**
+**GLORY · GENJE / GENJENESS.** GENJE is independent creative practice, not a separate checkout brand. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Cooperative and embodied computing — 2026-11-27
 
