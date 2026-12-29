@@ -17,7 +17,7 @@ Cross-repository naming and link authority: [Canonical Repository Identity & Ref
 **GENJE / GENJE ZA WARENA**  
 **Authored English interpretation:** GREATNESS.
 
-GENJE is the GLORY / EXPRESSION practice: a Genge-rooted creative practice exploring sound, E-Genge, livecoding, music, movement, choreography and embodied performance. It brings these practices into dialogue while preserving their distinct forms, histories and authorship.
+GENJE is the GLORY practice; EXPRESSION describes its creative function. It is a Genge-rooted creative practice exploring sound, E-Genge, livecoding, music, movement, choreography and embodied performance. It brings these practices into dialogue while preserving their distinct forms, histories and authorship.
 
 **WARENA builds and enables. GENJE creates and embodies.**
 
@@ -58,7 +58,7 @@ Credit composers, performers, choreographers, notators, collaborators and source
 
 - [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared knowledge, terminology and provenance.
 - [WARENA](https://github.com/donfelohke/WARENA-Digital) — technical systems and infrastructure.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE / ROOT and sole transaction interface.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE; loc-care enterprise and sole transaction interface. ROOT is a functional descriptor.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent and publication approval.
 
 **ONLY NAKEBUSEN TRANSACTS.** GENJE is not a commercial checkout or booking surface.
