@@ -8,7 +8,7 @@
 **Identity boundary:** The repository slug is GENJE-Digital-Natives. GENJE is the creative practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
-**GitHub About (canonical):** GENJE Digital Natives · GENJE ZA WARENA | NAKEBUSEN. Genge-rooted digital arts and research across CODE · SOUND · MOVEMENT · EXPERIENCE. Creative Expression. Disruptive Experiences. Livecoding, algorithmic music, choreography, movement notation and generative audiovisual art. #HisGenjeness · @donfelohke.
+**GitHub About (canonical):** GENJE Digital Natives · GENJE ZA WARENA | NAKEBUSEN. Genge-rooted digital arts and research across CODE · SOUND · MOVEMENT · EXPERIENCE. Creative Expression. Disruptive Experiences. Exploring livecoding, algorithmic music, choreography, movement notation and generative audiovisual art. #HisGenjeness · @donfelohke
 
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
 
