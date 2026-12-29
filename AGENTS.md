@@ -2,7 +2,7 @@
 
 ## Scope and authority
 - Read `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`, `SECURITY.md`, and relevant creative/performance records before proposing changes.
-- Consult the [GENJE Choreohacker skill](https://github.com/donfelohke/feloh-corpus/blob/main/skills/genje-choreohacker/SKILL.md) as guidance; the canonical shared terminology remains in the FELOH Corpus.
+- Consult the [GENJE Choreohacker skill](https://github.com/donfelohke/Black-Afrika/blob/main/skills/genje-choreohacker/SKILL.md) as guidance; the canonical shared terminology remains in the FELOH Corpus.
 
 ## Creative and technical integrity
 - Preserve human authorship, attribution, collaborators' contributions, cultural context, and source provenance.
@@ -19,7 +19,7 @@
 
 
 ## Public copy and editorial standard
-- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) to public summaries, repository descriptions and project updates.
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) to public summaries, repository descriptions and project updates.
 - Keep this repository's specialist facts, evidence and maturity authoritative here; link to the shared standard rather than duplicating it.
 - Use the GENJE / GLORY register: Use rhythmic, embodied and culturally specific language grounded in actual sound, movement, code, score, rehearsal, performance or source records. Credit collaborators and source communities. Distinguish research, proposal, work-in-progress, rehearsal and public performance.
 - Do not invent outcomes, metrics, credits, capabilities, permissions, releases or deployment status.
