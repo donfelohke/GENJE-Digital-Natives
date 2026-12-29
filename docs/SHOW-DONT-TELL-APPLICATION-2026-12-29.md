@@ -1,49 +1,30 @@
-# GENJE — SHOW, DON'T TELL Application
+# GENJE — SHOW, DON'T TELL application
 
-**Date:** 29 December 2026 · **Status:** Owner-approved working application  
-**Canonical standard:** [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)
+**Scope:** Creative identity, artist/project narratives, sound, livecoding, movement, choreography, notation, performance and cultural communication.  
+**Authority:** GENJE owns creative authorship, research, practice records and contributor attribution.
 
-## Brandcopy
+## CREATIVE COPY
 
-**GLORY / EXPRESSION — GENJE**  
-**GENJE ZA WARENA**  
-**Creative Expression. Disruptive Experiences.**
+Describe the work through its actual materials and actions: CODE · SOUND · MOVEMENT · EXPERIENCE. Name the instrument, language, score, movement practice, process, performance context or experiment where known. Use rhythm and image-rich language when it clarifies the experience, not as a substitute for describing the work.
 
-GENJE is a Genge-rooted creative practice. Its work is authored through code, sound, movement and experience. GENJE is not a WARENA product, a NAKEBUSEN service or a demographic label.
+GENJE is a Genge-rooted creative practice. Keep Genge and E-Genge, Kenyan music histories, Benga research, algorithmic music and wider African creative contexts distinct where their histories and sources differ. Avoid treating “African” as one aesthetic or asserting cultural continuity without evidence.
 
-## Creativecopy
+## BRANDCOPY
 
-Show actual compositions, livecoding sessions, scores, movement studies, choreography, performances, audiovisual systems and documented experiments. Credit collaborators, source traditions, samples, tools and upstream works. Preserve cultural context and distinguish influence, quotation, adaptation and original authorship.
+GENJE = GREATNESS is founder-authored interpretation. GENJE ZA WARENA describes a creative-technical relationship: WARENA builds and enables; GENJE creates and embodies. GENJE is not a WARENA product, subsidiary, checkout or booking service.
 
-Core vocabulary:
-- CODE · SOUND · MOVEMENT · EXPERIENCE
-- Genge-rooted sound and E-Genge exploration;
-- Benga and electronic music research;
-- livecoding and algorithmic music;
-- choreography, movement practice and embodied performance;
-- generative audiovisual work and creative technology.
+## TECHCOPY and research communication
 
-## Techcopy
+For tools, scores, notation and interoperability work, state format/version, representation, coordinate/timebase assumptions, transformations, information loss, source and validation. Distinguish Kinetography Laban, Benesh, Motif, C3D, BVH, FBX, OSC and MIDI by their actual purpose. A proposed Movement IR is not an implemented standard. A research protocol is not a completed parser or benchmark.
 
-Explain the system behind each creative artefact: language, runtime, protocol, timebase, event model, input/output, dependencies and reproducibility. Distinguish MIDI, OSC, C3D, BVH, FBX, Labanotation/Kinetography Laban, Benesh and Motif by purpose and representational level. Do not claim lossless interchange or a completed parser without validation evidence.
+## DESIGNCOPY and WEBCOPY
 
-## Designcopy
+Use the form of the work as the design source: score, timeline, code, sound structure, movement phrase or performance context. Provide captions and text alternatives where assets are published. Link to the actual work or record. Do not imply a public release when only a concept, study or rehearsal exists.
 
-Interfaces should make performance state, control, timing and feedback legible without distracting from the work. Respect physical performers, latency, accessibility and consent. Avoid turning movement into surveillance or beauty scoring.
+## ADCOPY
 
-## Webcopy and Adcopy
+Promote only a real performance, release, workshop or collaboration with confirmed details. State date, venue, participants, access, price and terms only when verified. Do not fabricate audience response, scarcity, endorsements or cultural authority.
 
-Describe a specific creative work or research question and link to its record. Collaboration correspondence is non-financial and does not imply a public rate card, booking availability or paid offer. **ONLY NAKEBUSEN TRANSACTS commercially.**
+## Rights and acceptance
 
-## Researchcopy
-
-Separate artistic statement, rehearsal observation, source analysis, notation hypothesis, technical prototype, validated result and performance record. State what was observed, by whom, under what conditions, and what remains uncertain.
-
-## Acceptance gate
-
-- [ ] Creator, collaborator and source credits are present.
-- [ ] Cultural context is specific and attributed.
-- [ ] Creative artefact and research proposal are not conflated.
-- [ ] Technical claims have inspectable implementation or test evidence.
-- [ ] Movement data does not imply surveillance or biometric authority.
-- [ ] Rights and consent are documented before publication.
+Credit composers, performers, choreographers, notators, collaborators and source communities. Obtain Gallery approval for each asset and channel. Keep source material, transformations, annotations and derivative representations traceable. Distinguish concept, research, rehearsal, prototype, performance and published release.
