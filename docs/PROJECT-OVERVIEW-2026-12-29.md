@@ -1,0 +1,41 @@
+# GENJE Digital Natives — Creative Practice Overview
+
+**Practice:** GLORY  
+**Identity:** GENJE / GENJENESS  
+**Signature expression:** GENJE ZA WARENA  
+**Role:** Genge-rooted digital arts, creative research and authored experiences.
+
+## Purpose
+GENJE explores how African-rooted contemporary creative practice can work through code, sound, movement and experience. It connects Genge-rooted sensibilities with digital-native tools and methods while treating authorship, cultural context and technical experimentation as distinct but related concerns.
+
+**Creative Expression. Disruptive Experiences.**
+
+## Four connected modes
+- **CODE:** livecoding, generative systems, algorithmic composition and creative software.
+- **SOUND:** electronic and algorithmic music, rhythm, sound design and research into Kenyan / African musical forms, including Benga.
+- **MOVEMENT:** choreography, embodied practice, movement notation and computational movement research.
+- **EXPERIENCE:** performance, installation, audiovisual systems and audience interaction.
+
+These modes are a creative framework, not a claim that every medium has a finished public release.
+
+## Methods and workstreams
+Livecoding; algorithmic music; choreography and movement notation; movement data and timelines; generative audiovisual art; creative technology; performance systems; cultural and musical research with source attribution.
+
+Distinguish authored work from studies of other artists, traditions or tools. Cite collaborators and upstream software. Do not present cultural forms as interchangeable or claim community endorsement without evidence.
+
+## Practice boundaries
+GENJE owns creative expression and authorship records. WARENA owns systems engineering. IKAI owns reflective-computing research. Gallery governs asset provenance, rights, consent and channel-specific publication approval. FELOH Corpus maintains shared definitions and research governance.
+
+**ONLY NAKEBUSEN TRANSACTS commercially.** Any commissioned or licensed creative work requires a separately documented and explicitly authorised arrangement; this repository is not a checkout or payment interface.
+
+## Evidence and maturity
+State whether each work is a sketch, research study, proposal, prototype, performed work, recorded work or released artefact. Provide source code, performance documentation, credits, dates, version and licence / rights status where applicable. A repository containing an idea or score does not establish that a performance occurred.
+
+## Publication and rights
+Do not publish recordings, photographs, voices, movement data or identifiable participant material without appropriate rights and consent. Asset presence in GitHub is not publication clearance. Follow Gallery's approval workflow and preserve original credits and provenance.
+
+## Start here
+- [Documentation index](docs/README.md)
+- [Knowledge base index](docs/knowledge-base-index.md)
+- [Movement notation and interoperability validation](docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)
+- [WARENA engineering repository](https://github.com/donfelohke/WARENA-Digital)
