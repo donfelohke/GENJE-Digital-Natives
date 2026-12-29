@@ -22,6 +22,6 @@ Use: `LIVE`, `PROTOTYPE`, `RESEARCH`, `CONCEPT`, `HISTORICAL`, `SUPERSEDED`, `UN
 
 ## Change process
 
-Use focused branches and pull requests for substantive changes. Describe creative and technical intent, authorship, cultural context, assets and rights, maturity, validation performed and known limitations. Link shared identity or ecosystem decisions to the [FELOH Sovereign Master Corpus (2026-11-20)](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md); retain earlier portfolio decisions as dated historical records.
+Use focused branches and pull requests for substantive changes. Describe creative and technical intent, authorship, cultural context, assets and rights, maturity, validation performed and known limitations. Link shared identity or ecosystem decisions to the [FELOH Sovereign Master Corpus (2026-11-20)](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md); retain earlier portfolio decisions as dated historical records.
 
 This document records intended governance. It does not assert that a formal committee, review rota, deployment process or repository protection rule is configured.
