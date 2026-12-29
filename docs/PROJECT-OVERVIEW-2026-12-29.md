@@ -35,9 +35,9 @@ State whether each work is a sketch, research study, proposal, prototype, perfor
 Do not publish recordings, photographs, voices, movement data or identifiable participant material without appropriate rights and consent. Asset presence in GitHub is not publication clearance. Follow Gallery's approval workflow and preserve original credits and provenance.
 
 ## Start here
-- [Documentation index](docs/README.md)
-- [Knowledge base index](docs/knowledge-base-index.md)
-- [Movement notation and interoperability validation](docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)
+- [Documentation index](README.md)
+- [Knowledge base index](knowledge-base-index.md)
+- [Movement notation and interoperability validation](GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)
 - [WARENA engineering repository](https://github.com/donfelohke/WARENA-Digital)
 
 ## Canonical GitHub discovery metadata
