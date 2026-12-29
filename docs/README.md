@@ -1,5 +1,10 @@
 # GENJE Documentation Index
 
+## Shared copy research · 29 December 2026
+
+- [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/9be8c3bb6064761247d45154b88652ed540436f8/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md) — shared annotated source library, research methods, evidence standards and project-specific copy-research routing. This index remains authoritative for this repository's specialist documentation.
+
+
 ## Communication doctrine and local application · 27 December 2026
 
 - [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, Webcopy, Adcopy, Brandcopy and Creative copy; Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
