@@ -119,3 +119,7 @@ Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 202
 **GENJE ZA WARENA.** Genge-rooted digital arts and research across **CODE · SOUND · MOVEMENT · EXPERIENCE**. Creative expression, disruptive experiences: livecoding, algorithmic music, choreography, movement notation and generative audiovisual work. GENJE creates and embodies; WARENA builds and enables.
 
 This is a creative practice and research identity, not a product catalogue or booking channel. Describe each work through its actual code, sound, score, movement practice, instrument, process, collaborators and performance context. Distinguish concept, research, rehearsal, prototype, performance and published release. Credit creators and source communities; publish visual/audio assets only within Gallery's documented rights, consent and channel-approval boundaries. **ONLY NAKEBUSEN TRANSACTS.**
+
+## Canonical dictionary and metadata vocabulary
+
+Use the [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) as the shared authority for canonical names, repository identities, About descriptions, terminology, evidence and maturity labels, copy disciplines and cross-project boundaries. This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
