@@ -1,5 +1,7 @@
 # GENJE — SHOW, DON'T TELL application
 
+**Canonical standard:** [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
 **Scope:** Creative identity, artist/project narratives, sound, livecoding, movement, choreography, notation, performance and cultural communication.  
 **Authority:** GENJE owns creative authorship, research, practice records and contributor attribution.
 
@@ -28,3 +30,11 @@ Promote only a real performance, release, workshop or collaboration with confirm
 ## Rights and acceptance
 
 Credit composers, performers, choreographers, notators, collaborators and source communities. Obtain Gallery approval for each asset and channel. Keep source material, transformations, annotations and derivative representations traceable. Distinguish concept, research, rehearsal, prototype, performance and published release.
+
+## Shared production taxonomy
+
+Apply the owner-approved FELOH SHOW, DON'T TELL Communication & Production System as the single cross-project standard: [canonical standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
+The six production disciplines are **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy**. **Copy Research / Researchcopy is the cross-cutting evidence discipline** informing all six; it is not a seventh production channel. Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes with their own specialist methods.
+
+Use **AUDIENCE → OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**. Preserve specialist source authority, evidence maturity, consent, accessibility and the actual channel constraints. This local application explains how the shared standard operates in this repository; it does not replace the canonical standard or claim formal institutional ratification.
