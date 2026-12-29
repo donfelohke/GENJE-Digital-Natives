@@ -12,7 +12,7 @@ GENJE / GENJE ZA WARENA is the EXPRESSION practice: Genge-rooted sound, E-Genge,
 
 ## Local application
 
-Apply the seven integrated disciplines: **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy.** Build substantive messages around audience → outcome → mechanism → evidence → boundary → next action. The work must demonstrate the claim through inspectable artefacts and real behaviour. Mark every claim with its actual maturity; do not promote research or proposals into implementation, validation or deployment.
+Apply the six copy disciplines: **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy.** Researchcopy, technical communication and UX microcopy are cross-cutting modes. Build substantive messages around audience → outcome → mechanism → evidence → boundary → next action. The work must demonstrate the claim through inspectable artefacts and real behaviour. Mark every claim with its actual maturity; do not promote research or proposals into implementation, validation or deployment.
 
 Preserve distinctions between creative work, research, tools, notation, observed performance, sensor measurements, animation and interpretation. Name creators, performers, collaborators and contributions accurately. Describe actual form, process, context and experience; avoid generic innovation/immersion claims without evidence. Explain technical mechanisms without erasing artistic intent or embodied knowledge. Attribute cultural references and distinguish personal interpretation from community consensus. Distinguish concept, study, rehearsal, prototype, performance and published release.
 
