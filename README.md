@@ -1,5 +1,13 @@
 # GENJE — EXPRESSION
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/GENJE-Digital-Natives`  
+**Project identity:** GENJE  
+**Repository function:** GLORY · creative expression, sound, movement and performance  
+**Identity boundary:** The repository slug is GENJE-Digital-Natives. GENJE is the creative practice identity, not a repository alias.
+<!-- End canonical repository identity -->
+
 **GENJE / GENJE ZA WARENA**  
 **Authored English interpretation:** GREATNESS.
 
