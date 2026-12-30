@@ -44,3 +44,17 @@ GENJE contributes creative interpretation, cultural expression, public education
 
 ### Licence alignment
 Preserve the existing GPL-3.0 repository licence for covered original code. The canonical first-party software baseline is GPL-3.0-only where rights are controlled. Music, choreography, recordings, samples, images, performances and third-party assets require their own rights analysis; no blanket relicensing is implied.
+
+
+## Additional programme alignment · African Civilian Aerospace, Space & Autonomous Systems
+
+GENJE may contribute creative interpretation and accessible public learning to the [Black-Afrika civilian programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilian-aerospace-space-autonomous-systems). Creative work may explain reviewed space science, Earth observation, civilian aviation, engineering, climate data and African research institutions through sound, movement, performance and digital-native formats.
+
+- [Civilian space-science communication practice](docs/AFRICAN-CIVILIAN-SPACE-SCIENCE-COMMUNICATION-PRACTICE-2026-12-30.md)
+- [Black-Afrika research baseline and country evidence](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/RESEARCH-BASELINE-AND-SOURCE-REGISTER-2026-12-30.md)
+
+### Creative boundary
+
+Black-Afrika retains factual and historical research authority; the relevant specialist repository retains technical authority. GENJE retains creative authorship and responsibility for rights, attribution, consent, cultural context and publication decisions.
+
+Distinguish documentary, explanatory, interpretive, speculative and fictional work. Do not present generated or illustrative media as actual satellite imagery, mission photography or engineering test evidence. Do not imply institutional endorsement without documented permission. No campaign, performance or public release is claimed by this adoption profile.
