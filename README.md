@@ -8,6 +8,17 @@
 **Identity boundary:** The repository slug is GENJE-Digital-Natives. GENJE is the creative practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme contribution · African Civilian Space Science Communication
+
+GENJE may translate reviewed civilian aerospace and space-science findings into accessible creative expression. Documentary evidence remains with Black-Afrika; technical findings remain with the relevant specialists. Creative rights and community consent apply.
+
+- [Science communication practice and safeguards](docs/AFRICAN-CIVILIAN-SPACE-SCIENCE-COMMUNICATION-PRACTICE-2026-12-30.md)
+- [Canonical programme and evidence baseline](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilian-aerospace-space-autonomous-systems)
+
+**Status:** Creative practice framework only; no campaign, performance, recording or public release is claimed.
+
+
+
 ## Cross-programme contribution · African Civilisational Knowledge
 
 GENJE contributes creative research and expression across African futurisms, folklore, nganya/matatu visual and sound culture, multilingual performance and digital folklore. Documentary evidence, artistic interpretation and fiction remain distinct; rights and consent apply.
