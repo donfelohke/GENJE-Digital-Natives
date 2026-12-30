@@ -37,3 +37,8 @@ Use a focused branch and explain:
 5. Known limitations and follow-up work.
 
 Do not turn a proposal into a claim of implementation through repetition.
+
+
+## Licensing and rights review
+
+Before contributing, identify authorship, provenance and the exact rights you are authorised to grant. Follow [LICENSING.md](LICENSING.md) and the [shared FELOH copyleft policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Preserve upstream notices. Do not submit third-party, participant, customer, cultural or media material without the necessary rights and consent. A repository-level LICENSE is not proof that every file is covered. No blanket retroactive relicensing is authorised.
