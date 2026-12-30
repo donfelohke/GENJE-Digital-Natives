@@ -25,3 +25,18 @@ Preserve the existing GPL-3.0 LICENSE for covered original works. Do not assume 
 For code, use the applicable language's established formatters, linters and tests. Prefer documented formats and adapters over proprietary lock-in; preserve provenance and record lossy conversions. Validate accessibility and user control for interactive experiences.
 
 **Boundary:** Programme participation does not imply that an energy, AI or communications installation exists or that creative assets are cleared for every use.
+
+
+## Programme-wide alignment · 30 December 2026
+
+GENJE contributes creative interpretation, cultural expression, public education and accessible communication to the [integrated programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/energy-data-self-determination). It does not become an infrastructure, energy, data-processing or AI deployment authority.
+
+### Required practice
+- Translate reviewed findings into explainers, performances and creative work without presenting illustrative material as documentary evidence.
+- Preserve authorship, collaborator credit, cultural context, participant consent and asset provenance.
+- Distinguish research, concept, rehearsal, live performance, recording, prototype and released work.
+- Avoid surveillance, person-scoring, covert monitoring or unconsented data capture.
+- Route asset clearance through Gallery and technical claims through the relevant specialist repository.
+
+### Licence alignment
+Preserve the existing GPL-3.0 repository licence for covered original code. The canonical first-party software baseline is GPL-3.0-only where rights are controlled. Music, choreography, recordings, samples, images, performances and third-party assets require their own rights analysis; no blanket relicensing is implied.
