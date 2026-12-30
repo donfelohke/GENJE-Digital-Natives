@@ -8,6 +8,15 @@
 **Identity boundary:** The repository slug is GENJE-Digital-Natives. GENJE is the creative practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme contribution · African Civilisational Knowledge
+
+GENJE contributes creative research and expression across African futurisms, folklore, nganya/matatu visual and sound culture, multilingual performance and digital folklore. Documentary evidence, artistic interpretation and fiction remain distinct; rights and consent apply.
+
+- [Creative contribution and boundaries](docs/AFRICAN-CIVILISATIONAL-KNOWLEDGE-CREATIVE-CONTRIBUTION-2026-12-30.md)
+- [Canonical programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilisational-knowledge)
+
+
+
 ## Cross-programme contribution · Creative interpretation and transmission
 
 GENJE may contribute rights-cleared educational expression to the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md): sound, movement, performance, visual explanation and learning media. Creative interpretation must distinguish documented history from artistic interpretation, credit sources and contributors, and respect community consent and restricted knowledge. No sacred material is presumed available for adaptation.
