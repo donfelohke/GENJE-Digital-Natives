@@ -170,6 +170,12 @@ This is the current public-facing repository identity. Older dated planning and 
 The single public founder identity is **F3L0H** · [@donfelohke](https://github.com/donfelohke) · **#HisGenjeness**. Retired aliases are not current brands or project identities. Follow the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md); preserve dated historical records and legal/payment names only where required.
 
 
+## Beauty · Technology · Expression programme contribution
+
+GENJE contributes the creative-expression dimension to the FELOH [Beauty · Technology · Expression integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-BEAUTY-TECHNOLOGY-EXPRESSION-INTEGRATION-2026-12-30.md): styling research, design, colour, form, texture, visual communication, editorial work, performance and creative authorship. Outputs should show process, context, attribution and the distinction between study, proposal and published work.
+
+Creative work involving people, cultural knowledge or third-party assets requires appropriate consent, provenance, rights review and channel-specific publication approval through Gallery. This programme link does not claim a released beauty collection, product or commercial service. **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 ## Licensing and copyleft
 
 See [LICENSING.md](LICENSING.md) for this repository's work-class boundaries and the [shared FELOH Libre-Source and Copyleft Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Do not infer that the root `LICENSE` covers every file, asset, dataset or contribution.
