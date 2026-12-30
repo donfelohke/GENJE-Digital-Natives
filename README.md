@@ -8,6 +8,11 @@
 **Identity boundary:** The repository slug is GENJE-Digital-Natives. GENJE is the creative practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme contribution · Creative interpretation and transmission
+
+GENJE may contribute rights-cleared educational expression to the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md): sound, movement, performance, visual explanation and learning media. Creative interpretation must distinguish documented history from artistic interpretation, credit sources and contributors, and respect community consent and restricted knowledge. No sacred material is presumed available for adaptation.
+
+
 **Shared subject-design standard:** [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) · [Portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md). Specialist authority and applicability boundaries remain local.
 
  
