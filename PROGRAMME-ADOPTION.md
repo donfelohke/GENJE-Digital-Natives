@@ -16,6 +16,10 @@ GENJE may explore creative expression and human-facing applications related to e
 - Do not turn embodied practice into covert monitoring, person-scoring, diagnosis or hidden profiling.
 - Record technical formats, tool versions, dependencies, timebases and transformations when interoperability is claimed.
 
+## Free culture and creative rights
+
+GENJE applies the shared [Black-Afrika GNU Philosophy & African Digital Sovereignty Research Dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md) to creative practice through the [Free Culture & Creative Rights Practicum](docs/learning/FREE-CULTURE-AND-CREATIVE-RIGHTS-PRACTICUM-2026-12-30.md). Creative source files, copyright licences, performer consent, attribution, third-party assets, cultural protocols and remuneration are separate considerations. No open licence is applied by default to all creative or community-held material; Gallery provenance and publication approval remain controlling.
+
 ## Licensing
 
 Preserve the existing GPL-3.0 LICENSE for covered original works. Do not assume that music, recordings, samples, choreography, photographs, participant performances or third-party assets are GPL-licensed merely because they appear in this repository. Select licences per work and rights holder. Use GFDL-1.3-or-later for suitable manuals and CC-BY-SA-4.0 for suitable publications only where the full work's rights permit. Keep trademarks and consent restrictions separate.
