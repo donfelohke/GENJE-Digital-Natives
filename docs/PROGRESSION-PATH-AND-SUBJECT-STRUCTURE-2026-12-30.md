@@ -36,3 +36,7 @@ Make progression and the seven design elements explicit for GENJE creative and m
 GENJE is creative expression. ONLY NAKEBUSEN TRANSACTS commercially.
 
 **GLORY · GENJE**
+
+## Copywriting & creative communication
+
+[Copywriting & Creative Communication Practicum](learning/COPYWRITING-AND-CREATIVE-COMMUNICATION-PRACTICUM-2026-12-30.md) establishes a self-paced working pathway across Brandcopy, Salescopy, Designcopy, Adcopy, Webcopy and Techcopy, with research, editing, rhetoric, accessibility, authorship and rights safeguards. Commercial facts and customer-facing sales authority remain with NAKEBUSEN; **ONLY NAKEBUSEN TRANSACTS.**
