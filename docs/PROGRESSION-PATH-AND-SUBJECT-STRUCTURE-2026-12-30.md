@@ -40,3 +40,9 @@ GENJE is creative expression. ONLY NAKEBUSEN TRANSACTS commercially.
 ## Copywriting & creative communication
 
 [Copywriting & Creative Communication Practicum](learning/COPYWRITING-AND-CREATIVE-COMMUNICATION-PRACTICUM-2026-12-30.md) establishes a self-paced working pathway across Brandcopy, Salescopy, Designcopy, Adcopy, Webcopy and Techcopy, with research, editing, rhetoric, accessibility, authorship and rights safeguards. Commercial facts and customer-facing sales authority remain with NAKEBUSEN; **ONLY NAKEBUSEN TRANSACTS.**
+
+## Cross-programme application — creative learning and interpretation
+
+GENJE may develop rights-cleared learning works for the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md), including sound, movement, performance, audiovisual explanation and creative interpretations of documented material. Suitable practice subjects include source-led storytelling, oral-history presentation, notation and the design of accessible educational experiences.
+
+**Boundary:** distinguish historical evidence from creative interpretation; retain source attribution, performer/creator rights and consent; do not adapt sacred or restricted material without explicit authority. These are potential contribution pathways, not a claim that programme media have been produced.
