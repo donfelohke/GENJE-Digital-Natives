@@ -58,3 +58,13 @@ GENJE may contribute creative interpretation and accessible public learning to t
 Black-Afrika retains factual and historical research authority; the relevant specialist repository retains technical authority. GENJE retains creative authorship and responsibility for rights, attribution, consent, cultural context and publication decisions.
 
 Distinguish documentary, explanatory, interpretive, speculative and fictional work. Do not present generated or illustrative media as actual satellite imagery, mission photography or engineering test evidence. Do not imply institutional endorsement without documented permission. No campaign, performance or public release is claimed by this adoption profile.
+
+
+### Current evidence and editorial references
+
+All factual communication about African space institutions, programmes, laws, funding or technical capability must be checked against the programme's current evidence authority:
+- [AfSA institutional, programme and non-duplication audit](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md)
+- [National space law and regulatory register](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md)
+- [Supplementary country profiles and governance findings](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md)
+
+Do not convert a draft law into an enacted law, a Cabinet approval into a functioning agency, a programme budget into disbursed funding, an MoU into a delivered project, or an illustrative render into documentary mission evidence. Attribute uncertainty and publication dates visibly.
