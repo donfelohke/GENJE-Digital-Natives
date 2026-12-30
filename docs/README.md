@@ -9,6 +9,8 @@ The shared standard applies to substantive subject programmes within this reposi
 
 **Applied practicum:** [Movement + Compute Practicum](learning/MOVEMENT-AND-COMPUTE-PRACTICUM-2026-12-30.md) — phrase description, notation comparison, editable computational response, peer critique and provenance. Pilot outputs and practitioner review remain open.
 
+**Free Culture & Creative Rights Practicum:** [Creative source, rights, consent, licensing and remuneration pathway](learning/FREE-CULTURE-AND-CREATIVE-RIGHTS-PRACTICUM-2026-12-30.md) · [Black-Afrika research dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md). GENJE owns creative practice; community authority, contributor rights and Gallery approval remain separate controls.
+
 ## Q347 canonical identity baseline · 26 December 2026
 
 FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
