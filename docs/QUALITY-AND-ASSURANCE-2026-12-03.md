@@ -42,3 +42,11 @@ Record creator and performer permissions, image/audio rights, venue restrictions
 - Accessibility and audience context considered.
 - Public copy checked against actual maturity.
 - Archive package includes originals, metadata and a change record.
+
+## Subject design and creative capability progression · 30 December 2026
+
+Apply the [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) to substantive sound, livecoding, movement, choreography, notation and production programmes. Connect concepts and cultural context, source materials, instruments/tools, guided practice, discipline-appropriate assessment, real-world performance/production and further references.
+
+Assessment must respect the discipline: documented critique, score interpretation, rhythmic/structural analysis, performer agency, technical reliability, accessibility and context may be relevant. State criteria before review. Preserve authorship, credits, source provenance, rights, permissions and participant consent. A rehearsal is not a release; a recording is not proof of reproducibility; a tool reference is not evidence of use. Progression to independent work requires a traceable work/session record and meaningful review, not merely attendance or a list of software.
+
+The Corpus portfolio audit records sampled findings; GENJE remains authoritative for creative practice and work records. **ONLY NAKEBUSEN TRANSACTS.**
