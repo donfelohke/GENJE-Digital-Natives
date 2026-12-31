@@ -3,6 +3,7 @@
 **CODE · SOUND · MOVEMENT · EXPERIENCE**
 
 **Canonical repository:** `donfelohke/GENJE-Digital-Natives`  
+**Repository function:** Independent creative, computational and embodied expression  
 **Practice:** Independent creative, computational and embodied expression  
 **Founder and author:** F3L0H · [@donfelohke](https://github.com/donfelohke)
 
