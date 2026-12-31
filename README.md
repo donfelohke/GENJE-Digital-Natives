@@ -13,7 +13,7 @@ I use GENJE to explore the relationships between code, sound, movement, performa
 **GENJE / GENJE ZA WARENA**  
 **GLORY · EXPRESSION**
 
-GENJE is an independent creative practice. The relationship phrase does not make GENJE a WARENA product, company, subsidiary, checkout or booking surface.
+GENJE is an independent creative practice. GENJE is not a WARENA product, company, subsidiary, checkout or booking surface. The relationship phrase does not change that boundary.
 
 ## Creative practice
 
