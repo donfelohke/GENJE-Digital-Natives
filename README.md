@@ -8,6 +8,13 @@
 
 I use GENJE to explore the relationships between code, sound, movement, performance and digital-native creative practice. GENJE is an independent creative domain—not a WARENA product, subsidiary, company, checkout or booking surface. **GENJE ZA WARENA** expresses an authored relationship without absorbing collaborators' authorship.
 
+## Identity and expression
+
+**GENJE / GENJE ZA WARENA**  
+**GLORY · EXPRESSION**
+
+GENJE is an independent creative practice. The relationship phrase does not make GENJE a WARENA product, company, subsidiary, checkout or booking surface.
+
 ## Creative practice
 
 The work may include livecoding, algorithmic composition, Genge-rooted sound, choreography, movement notation, generative audiovisual work and performance. Name the actual medium, process, creator and context; do not collapse distinct Kenyan or African traditions into one aesthetic.
